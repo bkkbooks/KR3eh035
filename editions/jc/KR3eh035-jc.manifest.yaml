@@ -1,0 +1,234 @@
+canonical_identifier: bkk:krp/KR3eh035/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eh035/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 中風論
+  identifiers:
+    krp: KR3eh035
+  tags:
+    kr-categories: KR3eh
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eh035.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eh035_000-jc.yaml, hash: 'sha256:934fe222d2af881890ae87318ce08e685098eef44f30841f3282e84063529000'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eh035_000-jc.markers.yaml, hash: 'sha256:c7a094b7cc5ca34fafbd50c1b518e7539526d2136f6f1f5b864c8e3a99ab66b1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 469
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d3.h1s1
+    span:
+    - front
+    - 469
+    - 803
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d5.h1s1
+    span:
+    - front
+    - 803
+    - 1592
+  label: 論經絡次序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d4.h1s1
+    span:
+    - body
+    - 0
+    - 1419
+  label: 論臟象
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d6.h1s1
+    span:
+    - body
+    - 1419
+    - 1860
+  label: 論經絡淺深
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d7.h1s1
+    span:
+    - body
+    - 1860
+    - 2552
+  label: 論奇經八脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d8.h1s1
+    span:
+    - body
+    - 2552
+    - 2936
+  label: 論總
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d9.h1s1
+    span:
+    - body
+    - 2936
+    - 3158
+  label: 論宗氣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d10.h1s1
+    span:
+    - body
+    - 3158
+    - 3413
+  label: 論營氣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d11.h1s1
+    span:
+    - body
+    - 3413
+    - 4800
+  label: 論衛氣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d12.h1s1
+    span:
+    - body
+    - 4800
+    - 6177
+  label: 論脈訣
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d13.h1s1
+    span:
+    - body
+    - 6177
+    - 6433
+  label: 論病因
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d14.h1s1
+    span:
+    - body
+    - 6433
+    - 6711
+  label: 論中風
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d15.h1s1
+    span:
+    - body
+    - 6711
+    - 7597
+  label: 論八風
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d16.h1s1
+    span:
+    - body
+    - 7597
+    - 8326
+  label: 論輕重
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d17.h1s1
+    span:
+    - body
+    - 8326
+    - 8668
+  label: 論寒熱
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d18.h1s1
+    span:
+    - body
+    - 8668
+    - 10689
+  label: 論證候
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d19.h1s1
+    span:
+    - body
+    - 10689
+    - 11454
+  label: 論風脈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d20.h1s1
+    span:
+    - body
+    - 11454
+    - 13083
+  label: 論治法
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d21.h1s1
+    span:
+    - body
+    - 13083
+    - 15391
+  label: 論藥餌
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eh035_jc_000-d22.h1s1
+    span:
+    - body
+    - 15391
+    - 16251
+  label: 附案
+  type: section
+  level: 1
+hash: sha256:109d22fe7ac6180dfdb9aa55940b0096883aca31fd13a5675891514b7b05ec0a
