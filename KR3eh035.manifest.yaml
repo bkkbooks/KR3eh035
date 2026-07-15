@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eh035/v1
 canonical_location: https://kanripo.org/bkk/KR3eh035/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 中風論
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eh035_000.yaml, hash: 'sha256:934fe222d2af881890ae87318ce08e685098eef44f30841f3282e84063529000'}
+  - {seq: 0, filename: KR3eh035_000.yaml, hash: 'sha256:a2513308f215a9951f34d1c1d9a746b6bd9098f01b8ab0643682d892ba84baa3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eh035_000.markers.yaml, hash: 'sha256:5f5613e4101d1794bc77de6c72b4f928d2c16ed1c8a9e5d3c26bc13a46fe5578'}
+  - {seq: 0, role: markers, filename: assets/KR3eh035_000.markers.yaml, hash: 'sha256:bd47d71bcacc3cded12be2cac1060d098920fbbfbe0e0d8e3ee58454fc6c6649'}
 table_of_contents:
 - ref:
     seq: 0
@@ -231,4 +231,7 @@ table_of_contents:
   label: 附案
   type: section
   level: 1
-hash: sha256:224f1c6977a6417f499bf531110e44b7f435bf4dd13c034b08dedb71089ba73d
+hash: sha256:e65d6d08e8d751b2a347a92d48c89c4b5efa1441146447f44809dd17225fa32c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
